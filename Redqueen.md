@@ -1,3 +1,5 @@
+Global Illumination Renderer
+
 Features
 * Extremely Simple APIs
 * Small Memory Footprint
