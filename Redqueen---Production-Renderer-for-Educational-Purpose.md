@@ -1,4 +1,3 @@
-# Redqueen
 Features
 * Extremely Simple APIs
 * Small Memory Footprint
