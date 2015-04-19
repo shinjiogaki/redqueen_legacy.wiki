@@ -1,4 +1,4 @@
-Global Illumination Renderer
+# Global Illumination Renderer
 
 Features
 * Extremely Simple APIs
